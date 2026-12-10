@@ -5,7 +5,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/DATA%20SCIENCE-E53935?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MACHINE%20LEARNING-B71C1C?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/BUSINESS%20INTELLIGENCE-8E0000?style=for-the-badge&logo=powerbi&logoColor=white" />
   <img src="https://img.shields.io/badge/DATA%20ANALYTICS-333333?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+  <img src="https://img.shields.io/badge/IT%20INFRASTRUCTURE-555555?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
 <p align="center">
@@ -34,32 +36,36 @@ I am currently developing my technical skills through academic projects and prep
 
 ## 🚀 Featured Projects
 
-### 📊 Data Science & Analytics
+### 📊 Data Science & Business Intelligence
 
 | Project | Description | Technologies |
 |---|---|---|
-| Gapminder — Statistical Data Analysis | Exploratory and statistical analysis of international development data through multiple visualisation techniques. | Python, Pandas, Seaborn, Plotly |
-| Equipment & Loan Management Database | Relational database design, management and analytical SQL queries. | SQL, MySQL |
-| SAED — Sales Analytics Application | Desktop application for sales data processing, statistical analysis, filtering and reporting. | Java, Swing, MVC |
-| Railway Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
+| Global Development Data Analysis & Visualization | Exploratory and statistical analysis of international development data through multiple visualization techniques. | Python, Pandas, Seaborn, Plotly |
+| Equipment & Asset Management Database System | Relational database design, management and analytical SQL queries. | SQL, MySQL |
+| Sales Data Analytics & Management System | Desktop application for sales data processing, statistical analysis, filtering and reporting. | Java, Swing, MVC |
+| Railway Network Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
 
 ### 🖥️ IT Infrastructure & Networking
 
 | Project | Description | Technologies |
 |---|---|---|
-| Enterprise Data Center Design | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
-| Orichama — Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, VLAN, TCP/IP |
+| Enterprise Data Center Infrastructure Design | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
+| Enterprise Network Architecture & Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, VLAN, TCP/IP |
 
 ---
 
 ## 💻 Technical Skills
 
 ### Programming Languages
-- Python
-- Java
-- SQL
+
+<p>
+  <img src="https://img.shields.io/badge/Python-E53935?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-B71C1C?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-333333?style=flat-square&logo=mysql&logoColor=white" />
+</p>
 
 ### Data Science & Data Analysis
+
 - Pandas
 - NumPy
 - Scikit-learn
@@ -70,6 +76,7 @@ I am currently developing my technical skills through academic projects and prep
 - Data Cleaning & Preprocessing
 
 ### Machine Learning
+
 - Logistic Regression
 - Support Vector Machines (SVM)
 - K-Means
@@ -78,11 +85,13 @@ I am currently developing my technical skills through academic projects and prep
 - t-SNE
 
 ### Business Intelligence & Visualization
+
 - Power BI
 - Advanced Excel
 - Data Visualization
 
 ### Databases & Other Technologies
+
 - MySQL
 - SQLite
 - Linux
@@ -159,7 +168,7 @@ These experiences have helped me develop important transferable skills:
 </p>
 
 <p align="center">
-  Learning. Analysing. Building. Improving.
+  <i>Learning. Analysing. Building. Improving.</i>
 </p>
 
 ---
