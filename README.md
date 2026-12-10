@@ -110,7 +110,7 @@ I am currently developing my technical skills through academic projects and prep
 
 ---
 
-## 🔥 Beyond Technology
+## Beyond Technology
 
 Outside my academic journey, I have professional experience in the industrial sector, having worked in a compressor manufacturing factory.
 
