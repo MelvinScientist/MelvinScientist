@@ -1,33 +1,60 @@
-# 👋 Hi, I'm Melvin Pires!
+<h1 align="center">MELVIN PIRES</h1>
 
-### 🎓 Data Science Student | Aspiring Data Scientist
+<h3 align="center">Data Science Student | Aspiring Data Scientist</h3>
 
-I'm a second-year student pursuing a degree in **Applied Computer Science for Data Science**, with a strong interest in Data Science, Machine Learning, Data Analytics and technology.
+<p align="center">
+  <img src="https://img.shields.io/badge/DATA%20SCIENCE-E53935?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MACHINE%20LEARNING-B71C1C?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/DATA%20ANALYTICS-333333?style=for-the-badge&logo=googleanalytics&logoColor=white" />
+</p>
 
-I enjoy exploring data, identifying patterns and transforming information into meaningful insights that can support better decision-making.
-
-I'm currently developing my technical skills through academic projects and preparing for my professional internship in February 2027.
+<p align="center">
+  <a href="mailto:melvinempregos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-E53935?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/MelvinScientist">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/melvin-pires-a44145280/">
+    <img src="https://img.shields.io/badge/LinkedIn-B71C1C?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## 🎓 Education & Additional Training
+## 👨‍💻 About Me
 
-**Applied Computer Science for Data Science**
-- Currently in my second year.
+I am a second-year student pursuing a degree in **Applied Computer Science for Data Science**, with a strong interest in Data Science, Machine Learning, Data Analytics and technology.
 
-**Additional Training**
-- English Language – Modular Training.
-- Information Technology – Modular Training:
-  - Advanced Microsoft Excel.
-  - HTML & CSS.
-  - Google Workspace tools.
-  - General computer literacy.
+I enjoy exploring data, identifying patterns and transforming information into meaningful insights that can support better decision-making.
+
+I am currently developing my technical skills through academic projects and preparing for my professional internship in February 2027.
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Data Science & Analytics
+
+| Project | Description | Technologies |
+|---|---|---|
+| Gapminder — Statistical Data Analysis | Exploratory and statistical analysis of international development data through multiple visualisation techniques. | Python, Pandas, Seaborn, Plotly |
+| Equipment & Loan Management Database | Relational database design, management and analytical SQL queries. | SQL, MySQL |
+| SAED — Sales Analytics Application | Desktop application for sales data processing, statistical analysis, filtering and reporting. | Java, Swing, MVC |
+| Railway Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
+
+### 🖥️ IT Infrastructure & Networking
+
+| Project | Description | Technologies |
+|---|---|---|
+| Enterprise Data Center Design | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
+| Orichama — Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, VLAN, TCP/IP |
 
 ---
 
 ## 💻 Technical Skills
 
-### Programming
+### Programming Languages
 - Python
 - Java
 - SQL
@@ -65,11 +92,29 @@ I'm currently developing my technical skills through academic projects and prepa
 
 ---
 
-## Beyond Technology
+## 🎓 Education & Additional Training
+
+**Applied Computer Science for Data Science**
+
+- Currently in my second year.
+- Preparing for my professional internship in February 2027.
+
+**Additional Training**
+
+- English Language — Modular Training.
+- Information Technology — Modular Training:
+  - Advanced Microsoft Excel.
+  - HTML & CSS.
+  - Google Workspace tools.
+  - General computer literacy.
+
+---
+
+## 🔥 Beyond Technology
 
 Outside my academic journey, I have professional experience in the industrial sector, having worked in a compressor manufacturing factory.
 
-I'm also a Volunteer Firefighter.
+I am also a **Volunteer Firefighter**.
 
 These experiences have helped me develop important transferable skills:
 
@@ -96,19 +141,26 @@ These experiences have helped me develop important transferable skills:
 
 ## 🌍 Languages
 
-- Portuguese – Native
-- English – Intermediate
+- Portuguese — Native
+- English — Intermediate
 
 ---
 
 ## 📫 Connect With Me
 
-- GitHub: [@MelvinScientist](https://github.com/MelvinScientist)
-- LinkedIn: [Melvin Pires](www.linkedin.com/in/melvin-pires-a44145280)
+- **GitHub:** [@MelvinScientist](https://github.com/MelvinScientist)
+- **Email:** [melvinempregos@gmail.com](mailto:melvinempregos@gmail.com)
+- **LinkedIn:** [Melvin Pires](https://www.linkedin.com/in/melvin-pires-a44145280/)
 
 ---
 
-*Always learning, analysing and building with data.*
+<p align="center">
+  <img src="https://img.shields.io/badge/ALWAYS%20LEARNING-E53935?style=for-the-badge" />
+</p>
+
+<p align="center">
+  Learning. Analysing. Building. Improving.
+</p>
 
 ---
 
