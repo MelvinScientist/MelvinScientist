@@ -1,4 +1,4 @@
-<h1 align="center">MELVIN PIRES</h1>
+<h1 align="center">MELVIN EDNER ARAÚJO PIRES</h1>
 
 <h3 align="center">Data Science Student | Aspiring Data Scientist</h3>
 
