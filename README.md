@@ -76,6 +76,7 @@ I am currently developing my technical skills through academic projects and prep
 - DBSCAN
 - PCA
 - t-SNE
+- Machine learning metrics
 
 ### Business Intelligence & Visualization
 - Power BI
