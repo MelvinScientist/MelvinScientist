@@ -38,7 +38,7 @@ I am currently developing my technical skills through academic projects and prep
 
 | Project | Description | Technologies |
 |---|---|---|
-| Gapminder — Statistical Data Analysis | Exploratory and statistical analysis of international development data through multiple visualisation techniques. | Python, Pandas, Seaborn, Plotly |
+| Gapminder — Statistical Data Analysis | This statistics project analyzes a dataset using 10 different visualizations and hypothesis testing. Each chart is interpreted to uncover patterns and relationships, and the test results are used to draw evidence-based conclusions | Python, Pandas, Seaborn, Matp lotlyb |
 | Equipment & Loan Management Database | Relational database design, management and analytical SQL queries. | SQL, MySQL |
 | SAED — Sales Analytics Application | Desktop application for sales data processing, statistical analysis, filtering and reporting. | Java, Swing, MVC |
 | Railway Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
@@ -48,7 +48,7 @@ I am currently developing my technical skills through academic projects and prep
 | Project | Description | Technologies |
 |---|---|---|
 | Enterprise Data Center Design | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
-| Orichama — Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, VLAN, TCP/IP |
+| Orichama — Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, Subnetting, VLAN, TCP/IP |
 
 ---
 
@@ -70,7 +70,7 @@ I am currently developing my technical skills through academic projects and prep
 - Data Cleaning & Preprocessing
 
 ### Machine Learning
-- Logistic Regression
+- Logistic Regression and Linear Regression
 - Support Vector Machines (SVM)
 - K-Means
 - DBSCAN
@@ -86,7 +86,6 @@ I am currently developing my technical skills through academic projects and prep
 - MySQL
 - SQLite
 - Linux
-- Ubuntu
 - Git & GitHub
 - HTML & CSS
 
