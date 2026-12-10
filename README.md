@@ -24,7 +24,7 @@
 
 ## 👨‍💻 About Me
 
-I am a second-year student pursuing a degree in **Applied Computer Science for Data Science**, with a strong interest in Data Science, Machine Learning, Data Analytics and technology.
+I am a second-year student pursuing a degree in **Applied Computer Science for Data Science**, with a strong interest in Data Science, Machine Learning, Data Analytics, Business Intelligence and Artificial Intelligence.
 
 I enjoy exploring data, identifying patterns and transforming information into meaningful insights that can support better decision-making.
 
