@@ -47,7 +47,7 @@ I am currently developing my technical skills through academic projects and prep
 
 | Project | Description | Technologies |
 |---|---|---|
-|[Enterprise Data Center Design](LINK_DO_REPOSITORIO) | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
+|[Enterprise Data Center Design]([LINK_DO_REPOSITORIO](https://github.com/MelvinScientist/Enterprise-Datacenter-Design)) | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
 | Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, Subnetting, VLAN, TCP/IP |
 
 ---
