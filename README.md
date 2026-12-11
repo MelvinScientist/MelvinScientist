@@ -40,7 +40,7 @@ I am currently developing my technical skills through academic projects and prep
 |---|---|---|
 | Multivariate Data Analysis and Processing | Data cleaning, preprocessing and exploratory analysis. Applied dimensionality reduction (PCA, t-SNE), clustering (K-Means, DBSCAN) and classification models (Logistic Regression, SVM), using validation and performance metrics. | Python, Pandas, Scikit-learn, PCA, t-SNE, K-Means, DBSCAN, SVM |
 | Data Science Project | Research project involving quantitative and qualitative data collection through questionnaires and pilot studies. Data processing and statistical analysis to identify patterns and support conclusions. | Python, Google Forms, Statistical Analysis, Data Cleaning |
-| Statistical Data Analysis | This statistics project analyzes a dataset using 10 different visualizations and hypothesis testing. Each chart is interpreted to uncover patterns and relationships, and the test results are used to draw evidence-based conclusions | Python, Pandas, Seaborn, Matp lotlyb |
+| Statistical Data Analysis | This statistics project analyzes a dataset using 10 different visualizations and hypothesis testing. Each chart is interpreted to uncover patterns and relationships, and the test results are used to draw evidence-based conclusions | Python, Pandas, Seaborn, Matplotlyb |
 | Equipment & Loan Management Database | Relational database design, management and analytical SQL queries. | SQL, MySQL |
 | Sales Analytics Application | Desktop application for sales data processing, statistical analysis, filtering and reporting. | Java, Swing, MVC |
 | Railway Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
