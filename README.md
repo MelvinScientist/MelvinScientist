@@ -40,19 +40,18 @@ I am currently developing my technical skills through academic projects and prep
 |---|---|---|
 | [Multivariate Data Analysis and Processing](https://github.com/MelvinScientist/multivariate-data-analysis) | Data cleaning, preprocessing and exploratory analysis. Applied dimensionality reduction (PCA, t-SNE), clustering (K-Means, DBSCAN) and classification models (Logistic Regression, SVM), using validation and performance metrics. | Python, Pandas, Scikit-learn, PCA, t-SNE, K-Means, DBSCAN, SVM |
 | Data Science Project | Research project involving quantitative and qualitative data collection through questionnaires and pilot studies. Data processing and statistical analysis to identify patterns and support conclusions. | Python, Google Forms, Statistical Analysis, Data Cleaning |
-| [Statistical Data Analysis](https://github.com/MelvinScientist/statistical-data-analysis) | This statistics project analyzes a dataset using 10 different visualizations and hypothesis testing. Each chart is interpreted to uncover patterns and relationships, and the test results are used to draw evidence-based conclusions | Python, Pandas, Seaborn, Matplotlyb |
+| Statistical Data Analysis | This statistics project analyzes a dataset using 10 different visualizations and hypothesis testing. Each chart is interpreted to uncover patterns and relationships, and the test results are used to draw evidence-based conclusions | Python, Pandas, Seaborn, Matplotlyb |
 | [Equipment & Loan Management Database](https://github.com/MelvinScientist/sql-database-project) | Relational database design, management and analytical SQL queries. | SQL, MySQL |
-| [Film Review Analysis System](https://github.com/MelvinScientist/java-review-analysis) | Desktop application for film review processing, sentiment analysis and reporting. | Java, Swing, MVC |
-| [Railway Operations Simulation](https://github.com/MelvinScientist/railway-operations-simulation) | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
+| Film Review Analysis System | Desktop application for film review processing, sentiment analysis and reporting. | Java, Swing, MVC |
+| Railway Operations Simulation | Railway operations simulation using algorithms, data structures and CSV processing. | Python, Algorithms, CSV |
 
 ### 🖥️ IT Infrastructure & Networking
 
-- [Ubuntu Server Administration Manual](https://github.com/MelvinScientist/ubuntu-server-manual)
 
 | Project | Description | Technologies |
 |---|---|---|
 |[Enterprise Data Center Design](https://github.com/MelvinScientist/Enterprise-Datacenter-Design) | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
-| [Enterprise Network Design](https://github.com/MelvinScientist/enterprise-network-design) | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, Subnetting, VLAN, TCP/IP |
+| Enterprise Network Design | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, Subnetting, VLAN, TCP/IP |
 
 ---
 
