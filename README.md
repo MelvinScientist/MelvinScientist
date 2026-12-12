@@ -52,6 +52,7 @@ I am currently developing my technical skills through academic projects and prep
 |---|---|---|
 |[Enterprise Data Center Design](https://github.com/MelvinScientist/Enterprise-Datacenter-Design) | Enterprise data center planning based on Tier III requirements, scalable infrastructure and rack management. | OpenDCIM, MySQL |
 | [Enterprise Network Design](https://github.com/MelvinScientist/enterprise-network-design) | Enterprise network design and simulation connecting three geographical locations. | Cisco Packet Tracer, Subnetting, VLAN, TCP/IP |
+| [Ubuntu Server Administration Manual](https://github.com/MelvinScientist/ubuntu-server-manual) | Step-by-step Ubuntu Server setup and administration manual. | Ubuntu Server, Linux, Apache, PHP |
 
 ---
 
